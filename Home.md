@@ -20,7 +20,7 @@ A mobile application (Android) that is targeted to travelers that love undergrou
 * User can add party crew.
 * User can register a name, color and Emoji for their party crew.
 
-## Platforms
+## Platform
 
 The platform of the app is Android. There are over 2 billion monthly active devices on Android.  
 
