@@ -1,10 +1,10 @@
-Developing Interactive Systems
+<sub>Developing Interactive Systems</sub>
 
-Lecturer: Ilja Shmorgun
+<sub>Lecturer: Ilja Shmorgun</sub>
 
-Developers: Fatih Durukan, Orhan Talha Kum 
+<sub>Developers: Fatih Durukan, Orhan Talha Kum</sub>
 
-Designer: Mariam (Masho) Margishvili
+<sub>Designer: Mariam (Masho) Margishvili</sub>
 
 
 # ClubTrips
