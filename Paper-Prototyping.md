@@ -1,10 +1,8 @@
 [[/images/Photo-Slides1.jpg]]
-
-![](https://github.com/talhakum/CrewFinder/blob/master/Photo-Slides1.jpg)
-![](https://github.com/talhakum/CrewFinder/blob/master/Photo-Slides2.jpg)
-![](https://github.com/talhakum/CrewFinder/blob/master/Photo-Slides3.jpg)
-![](https://github.com/talhakum/CrewFinder/blob/master/Photo-Slides4.jpg)
-![](https://github.com/talhakum/CrewFinder/blob/master/Photo-Slides5.jpg)
-![](https://github.com/talhakum/CrewFinder/blob/master/Prototype1.jpg)
-![](https://github.com/talhakum/CrewFinder/blob/master/Prototype2.jpg)
-![](https://github.com/talhakum/CrewFinder/blob/master/Prototype3.jpg)
+[[/images/Photo-Slides2.jpg]]
+[[/images/Photo-Slides3.jpg]]
+[[/images/Photo-Slides4.jpg]]
+[[/images/Photo-Slides5.jpg]]
+[[/images/Photo-Slides1.jpg]]
+[[/images/Prototype1.jpg]]
+[[/images/Prototype2.jpg]]
