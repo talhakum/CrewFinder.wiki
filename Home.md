@@ -7,20 +7,19 @@
 <sub>Designer: Mariam (Masho) Margishvili</sub>
 
 
-# Crew Finder
+# CrewFinder
 
 
-The Crew Finder is an Android phone app helping travelers find underground electronic music clubs worldwide. As well as that, it makes sure that clubbers never lose their party crew while being at the event.
-
+The CrewFinder is an Android phone app that helps people keep track of their party friends while being out. By registering a party crew, the app makes sure that clubbers stick together during the party.
 
 ## Problem
 
-After going out to the party it is easy to lose your friends in a crowded place. Because of the noise, sometimes it is hard to reach them by phone.
+After going out to the party it is easy to lose friends in a crowded place. Because of the noise and some other circumstances sometimes it is hard to reach them by phone.
 
 
 ## Solution
 
-An app that prevents its users to lose each other while being out. It allows them to register the party crew (under a name, color, Emoji) and track each other's locations and find them.
+An app that prevents its users to lose each other while being out. It allows them to register the party crew (under a name, Emoji) and track each other's locations and find them.
 
 
 ## Data
@@ -54,4 +53,3 @@ The platform of the app is Android. There are over 2 billion monthly active devi
 * If the user needs a help, they can click “help” (question mark) button and the app guides them.
 * The app shows each party crew member’s location via map according to user input.
 * After registering a party crew, the app gives you an emoji (its original) guide.
-
